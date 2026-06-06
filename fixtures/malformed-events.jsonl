@@ -1,0 +1,5 @@
+{"session_id":"fixture-g","timestamp":"2026-06-03T10:00:00.000Z","model":"gpt-5-codex","role":"user","cwd":"/Users/example/projects/parser","input_tokens":400}
+this is not json
+{"session_id":"fixture-g","timestamp":"2026-06-03T10:01:00.000Z","model":"gpt-5-codex","role":"assistant","cwd":"/Users/example/projects/parser","output_tokens":600}
+{"timestamp":"2026-06-03T10:02:00.000Z","role":"assistant","output_tokens":100}
+{"session_id":"fixture-g","timestamp":"not-a-date","model":"gpt-5-codex","command":"pnpm test","cwd":"/Users/example/projects/parser","input_tokens":120,"output_tokens":90}

@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Build and test output
+.next/
+dist/
+build/
+coverage/
+.turbo/
+out/
+tsconfig.tsbuildinfo
+
+# Local database and backups
+data/
+backups/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Local Codex data and logs
+.codex/
+*.log
+*.jsonl.local
+rollout-*.jsonl
+trace-*.jsonl
+transcript-*.jsonl
+
+# Secrets and local env files
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
+
+# Local screenshots/previews
+screenshots/
+previews/
+*.screenshot.png
+*.preview.png
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

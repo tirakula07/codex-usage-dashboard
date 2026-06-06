@@ -1,0 +1,6 @@
+{"run_id":"fixture-d","ts":"2026-05-30T14:20:00.000Z","metadata":{"model":"gpt-5"},"type":"user_message","workspace":"/Users/example/projects/vector","input_tokens":1600}
+{"run_id":"fixture-d","ts":"2026-05-30T14:23:00.000Z","metadata":{"model":"gpt-5"},"type":"assistant_message","workspace":"/Users/example/projects/vector","input_tokens":2200,"input_cached_tokens":800,"output_tokens":1400,"output_reasoning_tokens":320}
+{"run_id":"fixture-d","ts":"2026-05-30T14:25:00.000Z","metadata":{"model":"gpt-5"},"tool_invocation":{"name":"browser.navigate"},"workspace":"/Users/example/projects/vector","total_tokens":300}
+{"id":"fixture-e","started_at":"2026-06-01T08:00:00.000Z","model":"unknown-local-model","role":"user","project_path":"/Users/example/projects/unknown","input_tokens":700}
+{"id":"fixture-e","started_at":"2026-06-01T08:03:00.000Z","model":"unknown-local-model","role":"assistant","project_path":"/Users/example/projects/unknown","output_tokens":920}
+{"session_id":"fixture-f","timestamp":"2026-06-02T18:20:00.000Z","model":"gpt-5-codex","role":"assistant","project_path":"/Users/example/projects/atlas","tool_name":"mcp.filesystem","input_tokens":500,"cached_input_tokens":250,"output_tokens":120,"reasoning_tokens":80}
