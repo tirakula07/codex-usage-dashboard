@@ -190,26 +190,6 @@ pnpm db:backup
 
 Backups are written to gitignored `backups/`. To restore manually, stop the server, copy a backup over `data/codex-usage.sqlite`, and restart the app.
 
-## Phase 5 Skeleton
-
-The OpenAI Usage/Cost API connector exists only as disabled skeleton code:
-
-- `lib/openai-costs/client.ts`
-- `lib/openai-costs/types.ts`
-- `lib/openai-costs/sync.ts`
-- `app/api/sync/openai-costs/route.ts`
-
-If `OPENAI_ADMIN_KEY` is missing, it returns:
-
-```json
-{
-  "status": "not_configured",
-  "message": "OpenAI API cost connector is not configured."
-}
-```
-
-No network calls are made.
-
 ## Hosted Deployment Policy
 
 Third-party hosted deployment automation is intentionally disabled for this local-first release.
